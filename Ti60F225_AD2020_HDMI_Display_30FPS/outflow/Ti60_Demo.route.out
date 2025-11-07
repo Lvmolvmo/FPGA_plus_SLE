@@ -1,0 +1,941 @@
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:78] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:79] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:80] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:81] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:82] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:83] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:84] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:85] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:86] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:87] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:88] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:89] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:90] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:91] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:92] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:93] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:93] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:94] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:94] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:95] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:95] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:96] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:96] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:97] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:97] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:576] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:577] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:578] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:579] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:580] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:581] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:582] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:583] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:584] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:585] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:586] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:587] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:588] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:589] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:590] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:591] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:592] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:593] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:594] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:595] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:596] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:597] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:598] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:599] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:600] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:601] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:602] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:603] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:604] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:605] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:606] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:607] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Router Setup
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : [Setup Parallel Routing Scheduler]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Route Circuit with 32 threads
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 1.61% (from 4216ps to 4148ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2358ps to 2358ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4455ps to 4455ps)
+INFO     : CSS improved CPD of clock tac_clk by 2.02% (from 2470ps to 2420ps)
+INFO     : CSS improved CPD of clock twd_clk by 2.10% (from 2291ps to 2243ps)
+INFO     : CSS improved CPD of clock clk_sys by 1.74% (from 31038ps to 30499ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 4572ps to 4572ps)
+INFO     : CSS improved CPD of clock csi_rxc_i by 0.00% (from 2807ps to 2807ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.85% (from 4216ps to 4180ps in 11 iterations and 0.5 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Overridding delay budgets for 539 synchronizer-related pins
+
+INFO     : Iter  1: overlap=37179   heapops=3959339    (0%) cpd=30499 frr=1.00  msec=1875
+INFO     : [Setup Delay Budgets | 585.7 ms]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Hold Fixing
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Total min wire delay:   6335520
+INFO     : Hold fix wire delay:        357
+INFO     : Hold fix delay ratio:     0.01%
+INFO     : Pins requiring hold fix:  0.02%
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter  2: overlap=17598   heapops=3172759    (27%) cpd=30451 frr=1.00  msec=537
+INFO     : Iter  3: overlap=11815   heapops=2569982    (41%) cpd=30448 frr=1.00  msec=506
+INFO     : Iter  4: overlap=8111    heapops=2062695    (51%) cpd=30448 frr=1.00  msec=403
+INFO     : Iter  5: overlap=5285    heapops=1574397    (63%) cpd=30448 frr=1.00  msec=354
+INFO     : Iter  6: overlap=3649    heapops=1115635    (70%) cpd=30447 frr=1.00  msec=296
+INFO     : Iter  7: overlap=2610    heapops=807126     (75%) cpd=30458 frr=1.00  msec=237
+INFO     : Iter  8: overlap=2097    heapops=597729     (77%) cpd=30480 frr=1.00  msec=228
+INFO     : Iter  9: overlap=1799    heapops=497597     (79%) cpd=30489 frr=1.00  msec=200
+INFO     : Iter 10: overlap=1586    heapops=394319     (80%) cpd=30489 frr=1.00  msec=176
+INFO     : Iter 11: overlap=1382    heapops=391477     (80%) cpd=30511 frr=1.00  msec=172
+INFO     : Iter 12: overlap=1276    heapops=366834     (80%) cpd=30513 frr=1.00  msec=161
+INFO     : Iter 13: overlap=1149    heapops=325298     (80%) cpd=30505 frr=1.00  msec=150
+INFO     : Iter 14: overlap=1034    heapops=330201     (80%) cpd=30505 frr=1.00  msec=143
+INFO     : Iter 15: overlap=931     heapops=353645     (80%) cpd=30524 frr=1.00  msec=161
+INFO     : Iter 16: overlap=856     heapops=331609     (80%) cpd=30635 frr=1.00  msec=146
+INFO     : Iter 17: overlap=713     heapops=345612     (80%) cpd=30653 frr=1.01  msec=153
+INFO     : Iter 18: overlap=627     heapops=360341     (80%) cpd=30782 frr=1.01  msec=155
+INFO     : Iter 19: overlap=513     heapops=374656     (81%) cpd=31069 frr=1.02  msec=190
+INFO     : Iter 20: overlap=457     heapops=341725     (81%) cpd=31127 frr=1.02  msec=155
+INFO     : Iter 21: overlap=382     heapops=324390     (81%) cpd=31244 frr=1.02  msec=146
+INFO     : Iter 22: overlap=319     heapops=321531     (81%) cpd=31181 frr=1.02  msec=145
+INFO     : Iter 23: overlap=265     heapops=299643     (81%) cpd=31557 frr=1.03  msec=144
+INFO     : Iter 24: overlap=202     heapops=315134     (81%) cpd=31625 frr=1.04  msec=147
+INFO     : [Rebuild Parallel Routing Scheduler]
+INFO     : Iter 25: overlap=168     heapops=305021     (81%) cpd=31657 frr=1.04  msec=193
+INFO     : Iter 26: overlap=149     heapops=288428     (81%) cpd=31671 frr=1.04  msec=142
+INFO     : Iter 27: overlap=127     heapops=313644     (81%) cpd=31813 frr=1.04  msec=150
+INFO     : Iter 28: overlap=84      heapops=297760     (81%) cpd=31991 frr=1.05  msec=144
+INFO     : Iter 29: overlap=63      heapops=289360     (81%) cpd=32158 frr=1.05  msec=145
+INFO     : Iter 30: overlap=54      heapops=276624     (81%) cpd=32435 frr=1.06  msec=142
+INFO     : Iter 31: overlap=42      heapops=270954     (81%) cpd=32414 frr=1.06  msec=135
+INFO     : Iter 32: overlap=20      heapops=294614     (81%) cpd=32571 frr=1.07  msec=149
+INFO     : Iter 33: overlap=20      heapops=278420     (81%) cpd=32583 frr=1.07  msec=140
+INFO     : Iter 34: overlap=11      heapops=277319     (81%) cpd=32751 frr=1.07  msec=139
+INFO     : Iter 35: overlap=4       heapops=265784     (81%) cpd=32719 frr=1.07  msec=136
+INFO     : Iter 36: overlap=3       heapops=273281     (81%) cpd=32736 frr=1.07  msec=141
+INFO     : Iter 37: overlap=1       heapops=269075     (81%) cpd=32884 frr=1.08  msec=139
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 4522ps to 4522ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2326ps to 2326ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4579ps to 4579ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2432ps to 2432ps)
+INFO     : CSS improved CPD of clock twd_clk by -0.72% (from 2219ps to 2235ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.25% (from 32884ps to 32801ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 5963ps to 5963ps)
+INFO     : CSS improved CPD of clock csi_rxc_i by 0.00% (from 3435ps to 3435ps)
+INFO     : Discretized beneficial skew improved geomean CPD by -0.07% (from 4522ps to 4525ps in 1 iterations and 0.4 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter 38: overlap=0       heapops=264584     (81%) cpd=32801 frr=1.08  msec=571
+INFO     : Iter 39: overlap=4       heapops=265445     (81%) cpd=32651 frr=1.07  msec=144
+INFO     : Iter 40: overlap=2       heapops=265158     (81%) cpd=32653 frr=1.07  msec=142
+INFO     : Iter 41: overlap=1       heapops=264766     (81%) cpd=32801 frr=1.08  msec=137
+INFO     : Iter 42: overlap=1       heapops=264456     (81%) cpd=32801 frr=1.08  msec=132
+INFO     : Iter 43: overlap=1       heapops=264090     (81%) cpd=32801 frr=1.08  msec=127
+INFO     : Iter 44: overlap=1       heapops=263513     (81%) cpd=32801 frr=1.08  msec=147
+INFO     : Iter 45: overlap=1       heapops=263271     (81%) cpd=32801 frr=1.08  msec=133
+INFO     : Iter 46: overlap=1       heapops=263261     (81%) cpd=32801 frr=1.08  msec=127
+INFO     : Iter 47: overlap=1       heapops=263234     (81%) cpd=32801 frr=1.08  msec=141
+INFO     : Iter 48: overlap=0       heapops=263051     (81%) cpd=32801 frr=1.08  msec=139
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Result
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Succeeded in 11.64 seconds taking 48 iterations! 
+INFO     : 
+INFO     : First iteration critical path delay = 30.499 ns 
+INFO     : Last iteration critical path delay  = 32.801 ns (ratio = 1.08)
+INFO     : Max Routing Heap Size = 21,267
+INFO     : Routing trace written to file 'C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.troutingtraces' 
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing took 19.349 seconds.
+INFO     : 	Routing took 15.875 seconds (approximately) in total CPU time.
+INFO     : Routing virtual memory usage: begin = 242.944 MB, end = 363.676 MB, delta = 120.732 MB
+INFO     : 	Routing peak virtual memory usage = 511.584 MB
+INFO     : Routing resident set memory usage: begin = 253.752 MB, end = 373.704 MB, delta = 119.952 MB
+INFO     : 	Routing peak resident set memory usage = 514.736 MB
+           ***** Beginning stage final timing analysis ... *****
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:78] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:79] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:80] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:81] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:82] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:83] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:84] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:85] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:86] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:87] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:88] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:89] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:90] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:91] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:92] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:93] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:93] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:94] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:94] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:95] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:95] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:96] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:96] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:97] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:97] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:576] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:577] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:578] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:579] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:580] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:581] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:582] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:583] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:584] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:585] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:586] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:587] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:588] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:589] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:590] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:591] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:592] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:593] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:594] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:595] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:596] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:597] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:598] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:599] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:600] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:601] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:602] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:603] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:604] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:605] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:606] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:607] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1005:in[0] to i1005:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1055:in[0] to i1055:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1045:in[0] to i1045:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1035:in[0] to i1035:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1025:in[0] to i1025:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i1015:in[0] to i1015:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i985:in[0] to i985:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i995:in[0] to i995:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i915:in[0] to i915:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i975:in[0] to i975:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i965:in[0] to i965:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i955:in[0] to i955:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i945:in[0] to i945:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i935:in[0] to i935:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i925:in[0] to i925:out 
+INFO     : Timer::BuildGraph: ============ Cutting edge BACK edge from i905:in[0] to i905:out 
+Maximum possible analyzed clocks frequency
+ Clock Name  Period (ns)  Frequency (MHz)     Edge
+ tdqss_clk       2.436       410.509         (R-R)
+ core_clk        4.689       213.265         (R-R)
+ tac_clk         2.542       393.391         (R-R)
+ twd_clk         2.307       433.463         (R-R)
+ clk_sys        32.911        30.385         (R-R)
+ clk_pixel       6.073       164.663         (R-R)
+ csi_rxc_i       3.545       282.087         (R-R)
+
+Geomean max period: 4.656
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           2.604            0.168           (R-R)
+   tdqss_clk        core_clk            2.604            2.120           (R-R)
+   core_clk         tdqss_clk           2.604            1.549           (R-R)
+   core_clk         core_clk            5.208            0.519           (R-R)
+   core_clk         tac_clk             2.604            2.233           (R-R)
+   core_clk         twd_clk             0.541            0.302           (R-R)
+   tac_clk          core_clk            2.604            2.060           (R-R)
+   tac_clk          tac_clk             2.604            0.062           (R-R)
+   twd_clk          twd_clk             2.604            0.297           (R-R)
+   clk_sys          clk_sys            10.417          -22.494           (R-R)
+   clk_pixel        clk_pixel          13.441            7.368           (R-R)
+   csi_rxc_i        csi_rxc_i           6.000            2.455           (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           0.000           0.094            (R-R)
+   tdqss_clk        core_clk            0.000           0.150            (R-R)
+   core_clk         tdqss_clk           0.000           0.076            (R-R)
+   core_clk         core_clk            0.000           0.030            (R-R)
+   core_clk         tac_clk             0.000           0.067            (R-R)
+   core_clk         twd_clk            -1.883           2.016            (R-R)
+   tac_clk          core_clk            0.000           0.159            (R-R)
+   tac_clk          tac_clk             0.000           0.026            (R-R)
+   twd_clk          twd_clk             0.000           0.064            (R-R)
+   clk_sys          clk_sys             0.000           0.026            (R-R)
+   clk_pixel        clk_pixel           0.000           0.099            (R-R)
+   csi_rxc_i        csi_rxc_i           0.000           0.026            (R-R)
+
+WARNING  : Clock domain between clk_sys (rising) and clk_sys (rising) may not meet (slack: -22.494 ns) the setup (max) timing requirement
+INFO     : Write Timing Report to "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow\Ti60_Demo.timing.rpt" ...
+INFO     : final timing analysis took 15.6845 seconds.
+INFO     : 	final timing analysis took 3.6875 seconds (approximately) in total CPU time.
+INFO     : final timing analysis virtual memory usage: begin = 415.364 MB, end = 494.996 MB, delta = 79.632 MB
+INFO     : 	final timing analysis peak virtual memory usage = 511.584 MB
+INFO     : final timing analysis resident set memory usage: begin = 423.52 MB, end = 496.952 MB, delta = 73.432 MB
+INFO     : 	final timing analysis peak resident set memory usage = 514.736 MB
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully Read in Verific binary Netlist dump file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.vdb".
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(247): Input/inout port uart_rx_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(257): Input/inout port cmos_sdat_IN is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(262): Input/inout port cmos_pclk is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(263): Input/inout port cmos_vsync is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(264): Input/inout port cmos_href is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(265): Input/inout port cmos_data[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(266): Input/inout port cmos_ctl1 is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(316): Input/inout port lcd_tp_sda_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(320): Input/inout port lcd_tp_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(324): Input/inout port lcd_tp_int_i is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(344): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(345): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(346): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(353): Input/inout port awb_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(354): Input/inout port median_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(355): Input/inout port ccm_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(356): Input/inout port gamma_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(357): Input/inout port sharp_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(358): Input/inout port sobel_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(359): Input/inout port noise_en is unconnected and will be removed. [VDB-8003]
+WARNING  : C:\Users\86158\Desktop\fpga competition - copy\Ti60F225_AD2020_HDMI_Display_30FPS\example_top.v(360): Input/inout port light_en is unconnected and will be removed. [VDB-8003]
+WARNING  : CE port of EFX_DSP48 instance u_ccm/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance mult_185 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_ccm/mult_9 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_ccm/mult_13 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_ccm/mult_16 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gamma/mult_3 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gamma/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gamma/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/n154_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/mult_16 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/g_mul_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/b_mul_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/n154_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/g_mul_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_gamma/b_mul_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_light/mult_3 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_light/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_light/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/r_mul_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/g_mul_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/b_mul_pp_0x0 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/r_mul_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/g_mul_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_light/b_mul_pp_0x1 is permanently disabled [VDB-8002]
+WARNING  : Found 130 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0248318 seconds.
+INFO     : 	VDB Netlist Checker took 0.015625 seconds (approximately) in total CPU time.
+INFO     : VDB Netlist Checker virtual memory usage: begin = 423.18 MB, end = 423.268 MB, delta = 0.088 MB
+INFO     : 	VDB Netlist Checker peak virtual memory usage = 511.584 MB
+INFO     : VDB Netlist Checker resident set memory usage: begin = 435.364 MB, end = 435.452 MB, delta = 0.088 MB
+INFO     : 	VDB Netlist Checker peak resident set memory usage = 514.736 MB
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Net clk_lvds_1x promoted to global due to interface constraints.
+INFO     : Net cmos_pclk promoted to global due to interface constraints.
+INFO     : Net clk_pixel_10x promoted to global due to interface constraints.
+INFO     : Net clk_lvds_7x promoted to global due to interface constraints.
+INFO     : Net clk_27m promoted to global due to interface constraints.
+INFO     : Net dsi_serclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_byteclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_txcclk_i promoted to global due to interface constraints.
+INFO     : Found 0 constant generator nets.
+INFO     : Pass 0: Swept away 0 nets with no fanout.
+INFO     : logical_block #0(clk_24m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #1(clk_25m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #5(clk_pixel_2x) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #9(dsi_refclk_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #33(clk_54m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #149(i_dqs_n_hi[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #150(i_dqs_n_hi[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #151(i_dqs_n_lo[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #152(i_dqs_n_lo[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #171(csi_ctl0_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #174(csi_ctl1_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #177(csi_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #202(csi_rxd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #203(csi_rxd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #204(csi_rxd1_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #205(csi_rxd1_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #206(csi_rxd1_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #207(csi_rxd1_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #208(csi_rxd1_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #209(csi_rxd1_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #210(csi_rxd1_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #211(csi_rxd1_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #215(csi_rxd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #216(csi_rxd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #217(csi_rxd2_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #218(csi_rxd2_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #219(csi_rxd2_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #220(csi_rxd2_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #221(csi_rxd2_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #222(csi_rxd2_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #223(csi_rxd2_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #224(csi_rxd2_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #228(csi_rxd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #229(csi_rxd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #230(csi_rxd3_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #231(csi_rxd3_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #232(csi_rxd3_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #233(csi_rxd3_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #234(csi_rxd3_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #235(csi_rxd3_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #236(csi_rxd3_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #237(csi_rxd3_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #310(dsi_txd0_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #311(dsi_txd0_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #312(dsi_txd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #313(dsi_txd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #314(dsi_txd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #315(dsi_txd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #316(dsi_txd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #317(dsi_txd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #318(uart_rx_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #327(cmos_sdat_IN) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #331(cmos_vsync) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #332(cmos_href) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #333(cmos_data[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #334(cmos_data[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #335(cmos_data[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #336(cmos_data[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #337(cmos_data[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #338(cmos_data[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #339(cmos_data[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #340(cmos_data[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #341(cmos_ctl1) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #439(lcd_tp_sda_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #442(lcd_tp_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #445(lcd_tp_int_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #500(lcd_b7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #501(lcd_b7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #502(lcd_b7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #503(lcd_b7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #504(lcd_b7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #505(lcd_b7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #506(lcd_b7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #507(lcd_b7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #508(lcd_g7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #509(lcd_g7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #510(lcd_g7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #511(lcd_g7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #512(lcd_g7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #513(lcd_g7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #514(lcd_g7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #515(lcd_g7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #516(lcd_r7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #517(lcd_r7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #518(lcd_r7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #519(lcd_r7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #520(lcd_r7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #521(lcd_r7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #522(lcd_r7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #523(lcd_r7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #526(awb_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #527(median_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #528(ccm_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #529(gamma_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #530(sharp_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #531(sobel_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #532(noise_en) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #533(light_en) has no fanout.
+INFO     : Removing input.
+INFO     : Pass 0: Swept away 98 blocks with no fanout.
+INFO     : Pass 1: Swept away 0 nets with no fanout.
+INFO     : Pass 1: Swept away 0 blocks with no fanout.
+INFO     : Swept away 0 nets and 98 blocks in total.
+INFO     : Removed 0 LUT buffers
+INFO     : Sweept away 98 nodes
+INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.vdb".
+INFO     : Netlist pre-processing took 0.255307 seconds.
+INFO     : 	Netlist pre-processing took 0.09375 seconds (approximately) in total CPU time.
+INFO     : Netlist pre-processing virtual memory usage: begin = 393.468 MB, end = 443.652 MB, delta = 50.184 MB
+INFO     : 	Netlist pre-processing peak virtual memory usage = 511.584 MB
+INFO     : Netlist pre-processing resident set memory usage: begin = 405.636 MB, end = 455.032 MB, delta = 49.396 MB
+INFO     : 	Netlist pre-processing peak resident set memory usage = 514.736 MB
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Load Global Network took 0.670787 seconds.
+INFO     : 	Load Global Network took 0.046875 seconds (approximately) in total CPU time.
+INFO     : Load Global Network virtual memory usage: begin = 443.652 MB, end = 445.836 MB, delta = 2.184 MB
+INFO     : 	Load Global Network peak virtual memory usage = 511.584 MB
+INFO     : Load Global Network resident set memory usage: begin = 455.052 MB, end = 457.012 MB, delta = 1.96 MB
+INFO     : 	Load Global Network peak resident set memory usage = 514.736 MB
+INFO     : Reading C:/Efinity/2025.1/arch/.\rr_pb_hier_mapping.xml
+INFO     : Read proto netlist file C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/work_pnr\Ti60_Demo.net_proto
+INFO     : Read proto netlist for file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/work_pnr\Ti60_Demo.net_proto" took 0.019 seconds
+INFO     : Setup net and block data structure took 0.17 seconds
+INFO     : Reading core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Counting 1 clocks that are not assigned to clock resources as global clocks.
+INFO     : Packed netlist loading took 1.08381 seconds.
+INFO     : 	Packed netlist loading took 0.109375 seconds (approximately) in total CPU time.
+INFO     : Packed netlist loading virtual memory usage: begin = 443.652 MB, end = 475.54 MB, delta = 31.888 MB
+INFO     : 	Packed netlist loading peak virtual memory usage = 511.584 MB
+INFO     : Packed netlist loading resident set memory usage: begin = 455.032 MB, end = 484.532 MB, delta = 29.5 MB
+INFO     : 	Packed netlist loading peak resident set memory usage = 514.736 MB
+           ***** Ending stage packed netlist loading *****
+           
+INFO     : Run checks after load placement.
+INFO     : Reading core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+WARNING  : Clock net led_o[5] should not drive a normal pad, led_o[5]. Clock should only drive clkout pads defined in Interface Designer.
+INFO     : Successfully loaded placement data from "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.place".
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/outflow/Ti60_Demo.interface.csv"
+INFO     : Finished writing bitstream file C:/Users/86158/Desktop/fpga competition - copy/Ti60F225_AD2020_HDMI_Display_30FPS/work_pnr\Ti60_Demo.lbf.
+INFO     : Bitstream generation took 1.8742 seconds.
+INFO     : 	Bitstream generation took 0.359375 seconds (approximately) in total CPU time.
+INFO     : Bitstream generation virtual memory usage: begin = 441.38 MB, end = 551.26 MB, delta = 109.88 MB
+INFO     : 	Bitstream generation peak virtual memory usage = 551.26 MB
+INFO     : Bitstream generation resident set memory usage: begin = 450.556 MB, end = 561.728 MB, delta = 111.172 MB
+INFO     : 	Bitstream generation peak resident set memory usage = 561.728 MB
+           ***** Ending stage bitstream generation *****
+           
+INFO     : The entire flow of EFX_PNR took 84.9973 seconds.
+INFO     : 	The entire flow of EFX_PNR took 58.4062 seconds (approximately) in total CPU time.
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.764 MB, end = 551.26 MB, delta = 531.496 MB
+INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 551.26 MB
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 20.14 MB, end = 561.752 MB, delta = 541.612 MB
+INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 561.752 MB

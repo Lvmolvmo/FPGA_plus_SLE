@@ -1,0 +1,73 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2025.1.110.2.15 
+Date: Thu Nov  6 18:42:06 2025
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+ 
+Family: Titanium 
+Device: Ti60F225
+Top-level Entity Name: Ti60_Demo
+
+
+---------- GBUFCE Assignments (begin) ----------
+
+
++--------------------+----------+----------+
+|     Clock Net      | GBUFCE_X | GBUFCE_Y |
++--------------------+----------+----------+
+|      clk_27m       |   218    |   163    |
+|    clk_lvds_1x     |   218    |   162    |
+|    clk_lvds_7x     |   218    |   158    |
+|     clk_pixel      |    1     |   159    |
+|   clk_pixel_10x    |    1     |   164    |
+|      clk_sys       |    1     |   162    |
+|     cmos_pclk      |   111    |   322    |
+|      core_clk      |   218    |   164    |
+|   dsi_byteclk_i    |   112    |    1     |
+|    dsi_serclk_i    |   107    |    1     |
+|    dsi_txcclk_i    |   108    |    1     |
+|      led_o[5]      |   218    |   161    |
+|      tac_clk       |   111    |    1     |
+|     tdqss_clk      |   110    |    1     |
+|      twd_clk       |   218    |   159    |
+| uart_extinction_en |   113    |    1     |
++--------------------+----------+----------+
+
+
+----------- GBUFCE Assignments (end) ----------
+
+
+
+---------- Resource Summary (begin) ----------
+Inputs: 69 / 1703 (4.05%)
+Outputs: 484 / 2267 (21.35%)
+Global Clocks (GBUF): 16 / 32 (50.00%)
+Regional Clocks (RBUF): 0 / 32 (0.00%)
+	RBUF: Core: 0 / 16 (0.00%)
+	RBUF: Periphery: 0 / 8 (0.00%)
+	RBUF: Multi-Region: 0 / 8 (0.00%)
+XLRs: 19152 / 60800 (31.50%)
+	XLRs needed for Logic: 7667 / 60800 (12.61%)
+	XLRs needed for Logic + FF: 4066 / 60800 (6.69%)
+	XLRs needed for Adder: 3230 / 60800 (5.31%)
+	XLRs needed for Adder + FF: 393 / 60800 (0.65%)
+	XLRs needed for FF: 3140 / 60800 (5.16%)
+	XLRs needed for SRL8: 656 / 14720 (4.46%)
+	XLRs needed for SRL8+FF: 0 / 14720 (0.00%)
+	XLRs needed for Routing: 0 / 60800 (0.00%)
+Memory Blocks: 117 / 256 (45.70%)
+DSP Blocks: 38 / 160 (23.75%)
+---------- Resource Summary (end) ----------
+
+
+---------- DSP Packer Summary (begin) ----------
+
+	DSP48 blocks required to legally pack design: 38
+	DSP48 blocks recoverable by optimizing:
+		-> DSP24/12 control signals & parameters: 0
+	Best case scenario DSP count after optimizing: 38
+
+---------- DSP Packer Summary (end) ----------
+
+Elapsed time for entire flow: 0 hours 1 minutes 24 seconds

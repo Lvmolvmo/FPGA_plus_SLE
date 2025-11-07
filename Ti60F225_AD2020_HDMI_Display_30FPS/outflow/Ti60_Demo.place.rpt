@@ -1,0 +1,190 @@
+
+Efinix FPGA Placement and Routing.
+Version: 2025.1.110.2.15 
+Date: Thu Nov  6 18:41:25 2025
+
+Copyright (C) 2013 - 2025 Efinix, Inc. All rights reserved.
+ 
+Family: Titanium 
+Device: Ti60F225
+Top-level Entity Name: Ti60_Demo
+Elapsed time for packing: 0 hours 0 minutes 0 seconds
+
+---------- Resource Summary (begin) ----------
+Inputs: 69 / 1703 (4.05%)
+Outputs: 484 / 2267 (21.35%)
+Global Clocks (GBUF): 16 / 32 (50.00%)
+Regional Clocks (RBUF): 0 / 32 (0.00%)
+	RBUF: Core: 0 / 16 (0.00%)
+	RBUF: Periphery: 0 / 8 (0.00%)
+	RBUF: Multi-Region: 0 / 8 (0.00%)
+XLRs: 19152 / 60800 (31.50%)
+	XLRs needed for Logic: 7667 / 60800 (12.61%)
+	XLRs needed for Logic + FF: 4066 / 60800 (6.69%)
+	XLRs needed for Adder: 3230 / 60800 (5.31%)
+	XLRs needed for Adder + FF: 393 / 60800 (0.65%)
+	XLRs needed for FF: 3140 / 60800 (5.16%)
+	XLRs needed for SRL8: 656 / 14720 (4.46%)
+	XLRs needed for SRL8+FF: 0 / 14720 (0.00%)
+	XLRs needed for Routing: 0 / 60800 (0.00%)
+Memory Blocks: 117 / 256 (45.70%)
+DSP Blocks: 38 / 160 (23.75%)
+---------- Resource Summary (end) ----------
+
+
+---------- DSP Packer Summary (begin) ----------
+
+	DSP48 blocks required to legally pack design: 38
+	DSP48 blocks recoverable by optimizing:
+		-> DSP24/12 control signals & parameters: 0
+	Best case scenario DSP count after optimizing: 38
+
+---------- DSP Packer Summary (end) ----------
+
+
+---------- IO Interface Summary (begin) ----------
+
++------------------------+--------------+
+| Missing Interface Pins | Input/Output |
++------------------------+--------------+
+|      cmos_data[0]      |    Input     |
+|      cmos_data[1]      |    Input     |
+|      clk_pixel_2x      |    Input     |
+|        noise_en        |    Input     |
+|        light_en        |    Input     |
+|        sharp_en        |    Input     |
+|        sobel_en        |    Input     |
+|         ccm_en         |    Input     |
+|        gamma_en        |    Input     |
+|      cmos_data[4]      |    Input     |
+|      cmos_data[6]      |    Input     |
+|      cmos_data[2]      |    Input     |
+|       cmos_vsync       |    Input     |
+|     i_dqs_n_lo[1]      |    Input     |
+|     i_dqs_n_hi[1]      |    Input     |
+|      dsi_refclk_i      |    Input     |
+|        clk_54m         |    Input     |
+|       csi_scl_i        |    Input     |
+|       csi_ctl0_i       |    Input     |
+|       csi_ctl1_i       |    Input     |
+|         awb_en         |    Input     |
+|       median_en        |    Input     |
+|     i_dqs_n_lo[0]      |    Input     |
+|     i_dqs_n_hi[0]      |    Input     |
+|       uart_rx_i        |    Input     |
+|        clk_25m         |    Input     |
+|    dsi_txd3_lp_p_i     |    Input     |
+|    dsi_txd3_lp_n_i     |    Input     |
+|    dsi_txd0_lp_p_i     |    Input     |
+|    dsi_txd0_lp_n_i     |    Input     |
+|    dsi_txd1_lp_p_i     |    Input     |
+|    dsi_txd1_lp_n_i     |    Input     |
+|    dsi_txd2_lp_p_i     |    Input     |
+|    dsi_txd2_lp_n_i     |    Input     |
+|    csi_rxd2_hs_i[0]    |    Input     |
+|    csi_rxd2_hs_i[1]    |    Input     |
+|    csi_rxd2_hs_i[2]    |    Input     |
+|    csi_rxd2_hs_i[3]    |    Input     |
+|    csi_rxd2_hs_i[4]    |    Input     |
+|    csi_rxd2_hs_i[5]    |    Input     |
+|    csi_rxd2_hs_i[6]    |    Input     |
+|    csi_rxd2_hs_i[7]    |    Input     |
+|    csi_rxd2_lp_p_i     |    Input     |
+|    csi_rxd2_lp_n_i     |    Input     |
+|    csi_rxd3_hs_i[0]    |    Input     |
+|    csi_rxd3_hs_i[1]    |    Input     |
+|    csi_rxd3_hs_i[2]    |    Input     |
+|    csi_rxd3_hs_i[3]    |    Input     |
+|    csi_rxd3_hs_i[4]    |    Input     |
+|    csi_rxd3_hs_i[5]    |    Input     |
+|    csi_rxd3_hs_i[6]    |    Input     |
+|    csi_rxd3_hs_i[7]    |    Input     |
+|    csi_rxd3_lp_p_i     |    Input     |
+|    csi_rxd3_lp_n_i     |    Input     |
+|    csi_rxd1_hs_i[0]    |    Input     |
+|    csi_rxd1_hs_i[1]    |    Input     |
+|    csi_rxd1_hs_i[2]    |    Input     |
+|    csi_rxd1_hs_i[3]    |    Input     |
+|    csi_rxd1_hs_i[4]    |    Input     |
+|    csi_rxd1_hs_i[5]    |    Input     |
+|    csi_rxd1_hs_i[6]    |    Input     |
+|    csi_rxd1_hs_i[7]    |    Input     |
+|    csi_rxd1_lp_p_i     |    Input     |
+|    csi_rxd1_lp_n_i     |    Input     |
+|      cmos_data[7]      |    Input     |
+|      cmos_sdat_IN      |    Input     |
+|       cmos_ctl1        |    Input     |
+|      cmos_data[5]      |    Input     |
+|      cmos_data[3]      |    Input     |
+|       cmos_href        |    Input     |
++------------------------+--------------+
+
+----------- IO Interface Summary (end) ----------
+
+
+---------- IO Placement Summary (begin) ----------
+
++----------------------+--------------+
+| Unassigned Core Pins | Input/Output |
++----------------------+--------------+
+|     lcd_tp_sda_o     |    Output    |
+|    lcd_tp_sda_oe     |    Output    |
+|     lcd_tp_scl_o     |    Output    |
+|    lcd_tp_scl_oe     |    Output    |
+|     lcd_tp_int_o     |    Output    |
+|    lcd_tp_int_oe     |    Output    |
+|     lcd_tp_rst_o     |    Output    |
+|      lcd_pwm_o       |    Output    |
+|      lcd_blen_o      |    Output    |
+|    lcd_b7_0_o[7]     |    Output    |
+|    lcd_b7_0_o[6]     |    Output    |
+|    lcd_b7_0_o[5]     |    Output    |
+|    lcd_b7_0_o[4]     |    Output    |
+|    lcd_b7_0_o[3]     |    Output    |
+|    lcd_b7_0_o[2]     |    Output    |
+|    lcd_b7_0_o[1]     |    Output    |
+|    lcd_b7_0_o[0]     |    Output    |
+|    lcd_g7_0_o[7]     |    Output    |
+|    lcd_g7_0_o[6]     |    Output    |
+|    lcd_g7_0_o[5]     |    Output    |
+|    lcd_g7_0_o[4]     |    Output    |
+|    lcd_g7_0_o[3]     |    Output    |
+|    lcd_g7_0_o[2]     |    Output    |
+|    lcd_g7_0_o[1]     |    Output    |
+|    lcd_g7_0_o[0]     |    Output    |
+|    lcd_r7_0_o[7]     |    Output    |
+|    lcd_r7_0_o[6]     |    Output    |
+|    lcd_r7_0_o[5]     |    Output    |
+|    lcd_r7_0_o[4]     |    Output    |
+|    lcd_r7_0_o[3]     |    Output    |
+|    lcd_r7_0_o[2]     |    Output    |
+|    lcd_r7_0_o[1]     |    Output    |
+|    lcd_r7_0_o[0]     |    Output    |
+|    lcd_b7_0_oe[7]    |    Output    |
+|    lcd_b7_0_oe[6]    |    Output    |
+|    lcd_b7_0_oe[5]    |    Output    |
+|    lcd_b7_0_oe[4]    |    Output    |
+|    lcd_b7_0_oe[3]    |    Output    |
+|    lcd_b7_0_oe[2]    |    Output    |
+|    lcd_b7_0_oe[1]    |    Output    |
+|    lcd_b7_0_oe[0]    |    Output    |
+|    lcd_g7_0_oe[7]    |    Output    |
+|    lcd_g7_0_oe[6]    |    Output    |
+|    lcd_g7_0_oe[5]    |    Output    |
+|    lcd_g7_0_oe[4]    |    Output    |
+|    lcd_g7_0_oe[3]    |    Output    |
+|    lcd_g7_0_oe[2]    |    Output    |
+|    lcd_g7_0_oe[1]    |    Output    |
+|    lcd_g7_0_oe[0]    |    Output    |
+|    lcd_r7_0_oe[7]    |    Output    |
+|    lcd_r7_0_oe[6]    |    Output    |
+|    lcd_r7_0_oe[5]    |    Output    |
+|    lcd_r7_0_oe[4]    |    Output    |
+|    lcd_r7_0_oe[3]    |    Output    |
+|    lcd_r7_0_oe[2]    |    Output    |
+|    lcd_r7_0_oe[1]    |    Output    |
+|    lcd_r7_0_oe[0]    |    Output    |
++----------------------+--------------+
+
+----------- IO Placement Summary (end) ----------
+
